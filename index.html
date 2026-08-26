@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Recommendation Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Travel Recommendation</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search destinations..."
+                >
+
+                <button onclick="searchRecommendations()">
+                    Search
+                </button>
+
+                <button onclick="clearSearch()">
+                    Clear
+                </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="home-section">
+
+            <div class="home-content">
+
+                <h1>Explore Your Next Destination</h1>
+
+                <p>
+                    Discover beautiful destinations and find the perfect
+                    place for your next adventure.
+                </p>
+
+                <button onclick="showRecommendations()">
+                    Explore Recommendations
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECOMMENDATIONS SECTION -->
+        <section id="recommendations" class="recommendations-section">
+
+            <h2>Travel Recommendations</h2>
+
+            <div id="results" class="results-container">
+
+                <p>
+                    Search for a destination or click
+                    "Explore Recommendations".
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+
+            <h2>About Us</h2>
+
+            <p>
+                Welcome to our Travel Recommendation Platform.
+                Our goal is to help travelers discover exciting
+                destinations and plan memorable journeys.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have a question or suggestion? Get in touch with us.
+            </p>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Travel Recommendation Platform
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
