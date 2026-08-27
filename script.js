@@ -24,7 +24,7 @@ const destinations = [
         name: "Thailand",
         category: "beaches",
         description: "Enjoy tropical beaches, islands and exciting adventures.",
-        image: "https://images.unsplash.com/photo-1504214208698-ea1916f2195a?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
     },
 
     {
